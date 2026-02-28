@@ -1,0 +1,128 @@
+/* Quran.css */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&display=swap');
+
+:root {
+  --primary-emerald: #2d6a4f;
+  --gold-accent: #d4af37;
+  --bg-color: #f8f9fa;
+  --card-bg: #ffffff;
+}
+
+.quran-page-container {
+  background-color: var(--bg-color);
+  padding: 40px 5%;
+  min-height: 100vh;
+  font-family: 'Cairo', sans-serif;
+}
+
+.quran-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.quran-header h1 {
+  font-family: 'Amiri', serif;
+  font-size: 3rem;
+  color: var(--primary-emerald);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+.quran-header h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--gold-accent), transparent);
+}
+
+/* شبكة السور */
+.surah-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* بطاقة السورة */
+.surah-card {
+  background: var(--card-bg);
+  border-radius: 15px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #e0e0e0;
+  text-decoration: none !important; /* لإزالة خط الرابط */
+  display: block;
+}
+
+.surah-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(45, 106, 79, 0.1);
+  border-color: var(--primary-emerald);
+}
+
+.surah-link {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* رقم السورة بتصميم دائري */
+.surah-number {
+  background-color: rgba(212, 175, 55, 0.1);
+  color: var(--gold-accent);
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: 700;
+  margin-left: 15px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  font-size: 1.1rem;
+}
+
+.surah-info {
+  flex-grow: 1;
+}
+
+.surah-name-ar {
+  display: block;
+  font-family: 'Amiri', serif;
+  font-size: 1.4rem;
+  color: var(--primary-emerald);
+  margin-bottom: 4px;
+}
+
+.surah-details-en {
+  display: block;
+  font-size: 0.85rem;
+  color: #777;
+  letter-spacing: 0.5px;
+}
+
+.ayah-count {
+  background: #f0f4f2;
+  color: #555;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* حالة التحميل */
+.loading-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.5rem;
+  color: var(--primary-emerald);
+}

@@ -1,0 +1,154 @@
+/* home.css */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;700;900&display=swap');
+
+:root {
+  --primary-gold: #c5a059;
+  --dark-green: #1b4332;
+  --light-bg: #f9f7f2;
+  --white: #ffffff;
+  --text-main: #2d2d2d;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s ease-in-out;
+}
+
+.home-container {
+  font-family: 'Cairo', sans-serif;
+  background-color: var(--light-bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--dark-green) 0%, #081c15 100%);
+  color: var(--white);
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+.hero-section h1 {
+  font-family: 'Amiri', serif;
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+  color: var(--primary-gold);
+}
+
+.hero-section .subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+
+/* Quran Verse */
+.quran-verse {
+  background: var(--white);
+  margin: -40px auto 40px;
+  width: 80%;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  border-right: 5px solid var(--primary-gold);
+  border-left: 5px solid var(--primary-gold);
+  z-index: 10;
+  position: relative;
+}
+
+.quran-verse p {
+  font-family: 'Amiri', serif;
+  font-size: 1.8rem;
+  color: var(--dark-green);
+  margin-bottom: 10px;
+}
+
+.quran-verse span {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 0 10%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: var(--white);
+  padding: 40px 30px;
+  border-radius: 25px;
+  text-align: center;
+  transition: var(--transition);
+  border: 1px solid rgba(0,0,0,0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.feature-card .icon {
+  font-size: 3rem;
+  color: var(--primary-gold);
+  margin-bottom: 20px;
+  background: rgba(197, 160, 89, 0.1);
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--dark-green);
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  min-height: 50px;
+}
+
+/* Link Style as Button */
+.feature-card a {
+  text-decoration: none;
+  background-color: var(--dark-green);
+  color: var(--white);
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.feature-card a:hover {
+  background-color: var(--primary-gold);
+  letter-spacing: 1px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .hero-section h1 { font-size: 2.2rem; }
+  .quran-verse { width: 90%; padding: 20px; }
+  .quran-verse p { font-size: 1.4rem; }
+  .features-grid { padding: 0 5%; }
+}

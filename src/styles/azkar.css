@@ -1,0 +1,121 @@
+/* azkar.css */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+
+.azkar-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Cairo', sans-serif;
+  background-color: #fcfcfc;
+}
+
+.azkar-container h1 {
+  text-align: center;
+  font-family: 'Amiri', serif;
+  font-size: 2.8rem;
+  color: #1b4332;
+  margin-bottom: 30px;
+}
+
+/* التنسيق الجديد للأزرار (Tabs) */
+.azkar-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  background: #f0f0f0;
+  padding: 8px;
+  border-radius: 20px;
+}
+
+.tab-button {
+  padding: 12px 25px;
+  border: none;
+  background: transparent;
+  color: #666;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tab-button.active {
+  background: #ffffff;
+  color: #1b4332;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* بطاقة الذكر */
+.zikr-card {
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 30px;
+  margin-bottom: 20px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.zikr-card:hover {
+  transform: translateY(-5px);
+  border-color: #e0e0e0;
+}
+
+/* النص العربي الأساسي */
+.arabic-text {
+  font-family: 'Amiri', serif;
+  font-size: 1.6rem;
+  line-height: 2;
+  color: #2d3436;
+  text-align: justify;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* عداد التكرار */
+.count {
+  display: inline-block;
+  background: #f4f9f6;
+  color: #1b4332;
+  padding: 5px 20px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 1px solid #e1eee7;
+  margin-bottom: 15px;
+}
+
+/* الفائدة أو الثواب */
+.benefit {
+  color: #c5a059;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 10px 0;
+  padding-right: 15px;
+  border-right: 3px solid #c5a059;
+}
+
+/* المرجع أو الراوي */
+.reference {
+  color: #b2bec3;
+  font-size: 0.85rem;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* متجاوب مع الشاشات الصغيرة */
+@media (max-width: 600px) {
+  .arabic-text {
+    font-size: 1.3rem;
+  }
+  .azkar-tabs {
+    border-radius: 15px;
+  }
+  .tab-button {
+    padding: 10px 15px;
+    font-size: 0.9rem;
+  }
+}

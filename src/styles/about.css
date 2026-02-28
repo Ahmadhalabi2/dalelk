@@ -1,0 +1,124 @@
+/* about.css */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&display=swap');
+
+.about-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: 'Cairo', sans-serif;
+  color: #2d3436;
+}
+
+/* قسم العنوان الرئيسي */
+.about-hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero-icon {
+  font-size: 4rem;
+  color: #1b4332;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.about-hero h1 {
+  font-family: 'Amiri', serif;
+  font-size: 3rem;
+  color: #1b4332;
+  margin-bottom: 15px;
+}
+
+.main-desc {
+  font-size: 1.2rem;
+  color: #636e72;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* شبكة البطاقات */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.about-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+  border: 1px solid #f0f0f0;
+  transition: 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 50px rgba(0,0,0,0.06);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card-icon {
+  font-size: 1.5rem;
+  color: #c5a059;
+}
+
+.about-card h2 {
+  font-family: 'Amiri', serif;
+  font-size: 1.8rem;
+  color: #1b4332;
+  margin: 0;
+}
+
+.about-card p {
+  line-height: 1.8;
+  color: #636e72;
+}
+
+/* قائمة الأهداف */
+.goals-list {
+  list-style: none;
+  padding: 0;
+}
+
+.goals-list li {
+  position: relative;
+  padding-right: 25px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #636e72;
+}
+
+.goals-list li::before {
+  content: "•";
+  position: absolute;
+  right: 0;
+  color: #c5a059;
+  font-size: 1.5rem;
+  top: -5px;
+}
+
+/* الفوتر */
+.about-footer {
+  margin-top: 80px;
+  text-align: center;
+  padding: 30px;
+  /* تدرج لوني يجمع بين الأخضر الزمردي والذهبي المطفي */
+  background: linear-gradient(135deg, #1b4332 0%, #2d5a45 100%);
+  border-top: 5px solid #c5a059; /* لمسة ذهبية لربطه بباقي الموقع */
+  color: #fff; /* جعل النص أبيض ليكون واضحاً فوق هذا التدرج */
+}
+
+
+/* للموبايل */
+@media (max-width: 768px) {
+  .about-hero h1 { font-size: 2.2rem; }
+  .about-card { padding: 25px; }
+}
